@@ -278,6 +278,11 @@
     <img width="38" height="38" src="./public/images/bitbucket.png" alt="Bitbucket" title="Bitbucket"/>
   </a>
   <a 
+    href="https://render.com" target="_blank"
+  >
+    <img width="38" height="38" src="./public/images/render.svg" alt="Render" title="Render" />
+  </a>
+  <a 
     href="https://vercel.com" target="_blank"
   >
     <img width="38" height="38" src="./public/images/vercel.svg" alt="Vercel" title="Vercel" />
