@@ -5,7 +5,7 @@
 
 ## Work and academic life
 - 🎓 &nbsp; Graduated in **Electrical Engineering** from [Universidade Positivo](https://www.up.edu.br/)
-- 💼 &nbsp; Working as **Frontend Developer** at [Mathex](https://mathex.com.br)
+- 💼 &nbsp; Working as **Systems Development Instructor** at [SENAI]([https://mathex.com.br](https://novo.senaipr.org.br/pt/))
 
 ## GitHub status
 ![Marco-Veio's profile views](https://enhb8joerk83ele.m.pipedream.net)
